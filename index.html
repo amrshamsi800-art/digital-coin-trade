@@ -6,66 +6,49 @@
 <title>Digital Coin Trade</title>
 
 <style>
-body{
-    margin:0;
-    font-family: Arial, sans-serif;
-    background:#0f172a;
-    color:white;
-    text-align:center;
+body {
+    background-color: #000000; /* خلفية سوداء */
+    color: #D4AF37; /* نص ذهبي */
+    font-family: 'Arial', sans-serif;
 }
 
-header{
-    background:#1e293b;
-    padding:20px;
+h1, h2 {
+    color: #FFD700; /* لون ذهبي فاتح للعناوين */
+    text-align: center;
 }
 
-h1{
-    margin:0;
-    color:#22c55e;
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a; /* لون رمادي غامق جداً للجداول ليبرز الذهب */
+    border: 1px solid #D4AF37;
 }
 
-.lang-btn{
-    margin-top:10px;
-    padding:5px 15px;
-    border:none;
-    cursor:pointer;
-    border-radius:5px;
+th {
+    background-color: #D4AF37; /* رأس الجدول ذهبي */
+    color: #000000; /* نص الرأس أسود */
+    padding: 10px;
 }
 
-.container{
-    padding:20px;
+td {
+    border-bottom: 1px solid #333;
+    padding: 10px;
+    text-align: center;
+    color: #f1f1f1; /* نصوص البيانات أبيض مائل للرمادي لتكون مريحة للعين */
 }
 
-table{
-    width:100%;
-    max-width:800px;
-    margin:auto;
-    border-collapse:collapse;
-    margin-top:20px;
+.price-up { color: #FFD700; } /* الأسعار المرتفعة بالذهبي بدل الأخضر */
+.price-down { color: #aa0000; } /* الأسعار المنخفضة بالأحمر الغامق */
+
+button {
+    background-color: #D4AF37;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
 }
 
-th,td{
-    padding:12px;
-    border-bottom:1px solid #334155;
-}
-
-th{
-    background:#1e293b;
-}
-
-.price-up{
-    color:#22c55e;
-}
-
-.price-down{
-    color:#ef4444;
-}
-
-footer{
-    margin-top:40px;
-    padding:15px;
-    background:#1e293b;
-}
 </style>
 </head>
 
